@@ -79,10 +79,14 @@ Infrastructure identities and local user directories were anonymized. Archived s
 
 The original working directory was preserved. Only a separate export was anonymized. Benchmark numbers were preserved; anonymized files have different bytes, so their export hashes must not be confused with the original runtime hashes. Original captures describe historical machines and services, not live status.
 
-Private PI sessions, Git metadata, caches, binaries, compressed raw archives, binary profiler captures and third-party source/install trees are excluded. Exclusions do not delete any original research material. Upstream kernels, frameworks and model artifacts are separate works and retain their own licenses; an MIT license for original research code must not be read as relicensing them.
+Private PI sessions, Git metadata, caches, binaries, compressed raw archives, binary profiler captures and third-party source/install trees are excluded. Exclusions do not delete any original research material. Upstream kernels, frameworks and model artifacts are separate works and retain their own licenses; the MITNC-1.0 license for original research code must not be read as relicensing them.
 
-See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for provenance and licensing boundaries. Original research code and documentation are available under the [MIT License](LICENSE). Upstream implementations, copied excerpts, tools and model artifacts retain their own licenses; see the notices before redistributing them.
+See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for provenance and licensing boundaries. Original research code and documentation are available under the [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Upstream implementations, copied excerpts, tools and model artifacts retain their own licenses; see the notices before redistributing them.
 
 ## Export checks
 
 The anonymized copy passed Go controller tests (8 workers, 4 s wall time) and all 10 Python controller tests (0.130 s, one worker), using isolated temporary fixtures and mocked operations. 288 Python source files, 127 JSON files and 811 JSONL records passed static parsing. The two final comparison summaries preserve their original numeric structure. No GPU benchmark, model inference, installation or live service operation was performed.
+
+`PUBLICATION_MANIFEST.json` records the initial MIT publication, not the license for this revision.
+
+MITNC-1.0 is source-available, not OSI open source. It excludes Anthropic and the other parties defined in Section 2. It does not revoke rights already granted under MIT for earlier versions.
